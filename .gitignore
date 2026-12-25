@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+
+data/raw/
+data/processed/
+*.pdf
+# Development environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+
+# Private academic data and credentials
+data/
+.env
+.env.*
+*.pdf
+*.csv
+*.xlsx
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Local update packages and documentation
+step*-patch/
+*.zip
+LOCAL_CHECKPOINT.md
